@@ -1,15 +1,17 @@
-# OpenHydroNet
+# OpenHydroNet: District Heating & HVAC Hydronic Network Analysis Workbench
 
 [ **English** | [简体中文](README.zh-CN.md) ]
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
-[![Python: >=3.12](https://img.shields.io/badge/Python->=3.12-brightgreen.svg)](pyproject.toml)
+[![Python: >=3.12](https://img.shields.io/badge/Python-%3E%3D3.12-brightgreen.svg)](pyproject.toml)
 [![GitHub Repo](https://img.shields.io/badge/GitHub-OpenHydroNet-181717?logo=github)](https://github.com/wangzhichao-jpg/OpenHydroNet)
 [![Gitee Mirror](https://img.shields.io/badge/Gitee-OpenHydroNet-C71D23?logo=gitee)](https://gitee.com/bigtaurus/OpenHydroNet)
 
-**An offline, interpretable steady-state analysis workbench for district heating and HVAC hydronic networks.**
+**An offline, interpretable steady-state hydraulic calculation and simulation workbench for district heating networks and HVAC chilled/hot water piping systems.**
 
 > **Current Version**: `0.1.0-preview.5`. This open-source preview provides an out-of-the-box offline hydraulic solver, topology modeling canvas, and multi-scenario comparison tools for preliminary scheme design, academic research, and engineering calculations. For mission-critical or final construction documentation, independent engineering review against applicable codes is recommended.
+>
+> **Project Scope & Disambiguation**: OpenHydroNet is dedicated to building HVAC chilled/hot water distribution loops and municipal district heating hydronic networks. This software is **not affiliated with, endorsed by, or connected to** Google Research's river flood-forecasting project of the same name (`google-research/flood-forecasting`).
 
 OpenHydroNet is an open-source hydronic network engineering software designed for district heating distribution systems and central air-conditioning chilled/hot water loops. It combines a modern cross-platform desktop graphical user interface (Electron + React Flow) with a robust, physics-transparent Python numerical solver.
 

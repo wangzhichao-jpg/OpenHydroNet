@@ -1,15 +1,17 @@
-# OpenHydroNet
+# OpenHydroNet: 供热管网与空调水系统水力计算分析工作台
 
 [ [English](README.md) | **简体中文** ]
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
-[![Python: >=3.12](https://img.shields.io/badge/Python->=3.12-brightgreen.svg)](pyproject.toml)
+[![Python: >=3.12](https://img.shields.io/badge/Python-%3E%3D3.12-brightgreen.svg)](pyproject.toml)
 [![GitHub Repo](https://img.shields.io/badge/GitHub-OpenHydroNet-181717?logo=github)](https://github.com/wangzhichao-jpg/OpenHydroNet)
 [![Gitee Repo](https://img.shields.io/badge/Gitee-OpenHydroNet-C71D23?logo=gitee)](https://gitee.com/bigtaurus/OpenHydroNet)
 
-**离线、中文、可解释的供热与空调水系统稳态分析工作台。**
+**离线、中文、可解释的集中供热管网与中央空调水系统稳态水力计算与管网仿真分析工作台。**
 
-> 当前版本：`0.1.0-preview.5`。本项目正处于功能持续演进的开源预览阶段，提供开箱即用的离线水力计算、拓扑建模与工况对比能力，适合方案比选、教学科研与工程辅助设计。在安全关键或实际工程设计中，建议结合工程规范独立复核。
+> **当前版本**：`0.1.0-preview.5`。本项目正处于功能持续演进的开源预览阶段，提供开箱即用的离线水力计算、拓扑建模与工况对比能力，适合方案比选、教学科研与工程辅助设计。在安全关键或实际工程设计中，建议结合工程规范独立复核。
+>
+> **适用领域与重名消歧说明**：OpenHydroNet 专注于建筑暖通空调（HVAC）冷热水循环系统与市政集中供热管网的水力计算、水力平衡与管网仿真分析。本项目与 Google Research 研发的同名河流洪水预报项目（`google-research/flood-forecasting`）**无任何关联**。
 
 OpenHydroNet 是一套面向供热管网与中央空调冷热水系统的离线水力计算与管网仿真分析软件。包含现代化的跨平台桌面交互界面（基于 Electron + React Flow）与高精度独立 Python 数值求解内核。
 
