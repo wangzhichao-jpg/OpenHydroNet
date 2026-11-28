@@ -6,6 +6,7 @@
 [![Python: >=3.12](https://img.shields.io/badge/Python-%3E%3D3.12-brightgreen.svg)](pyproject.toml)
 [![GitHub Repo](https://img.shields.io/badge/GitHub-OpenHydroNet-181717?logo=github)](https://github.com/wangzhichao-jpg/OpenHydroNet)
 [![Gitee Repo](https://img.shields.io/badge/Gitee-OpenHydroNet-C71D23?logo=gitee)](https://gitee.com/bigtaurus/OpenHydroNet)
+[![在线试算台](https://img.shields.io/badge/在线试算台-openthermolab.org-0284c7)](https://openthermolab.org/calc/hydronet)
 
 **离线、中文、可解释的集中供热管网与中央空调水系统稳态水力计算与管网仿真分析工作台。**
 
@@ -15,7 +16,7 @@
 
 OpenHydroNet 是一套面向供热管网与中央空调冷热水系统的离线水力计算与管网仿真分析软件。包含现代化的跨平台桌面交互界面（基于 Electron + React Flow）与高精度独立 Python 数值求解内核。
 
-代码仓库：[GitHub](https://github.com/wangzhichao-jpg/OpenHydroNet) ｜ [Gitee 镜像](https://gitee.com/bigtaurus/OpenHydroNet)
+代码仓库：[GitHub](https://github.com/wangzhichao-jpg/OpenHydroNet) ｜ [Gitee 镜像](https://gitee.com/bigtaurus/OpenHydroNet) · [在线试算台](https://openthermolab.org/calc/hydronet)
 
 ## 当前核心功能
 

@@ -6,6 +6,7 @@
 [![Python: >=3.12](https://img.shields.io/badge/Python-%3E%3D3.12-brightgreen.svg)](pyproject.toml)
 [![GitHub Repo](https://img.shields.io/badge/GitHub-OpenHydroNet-181717?logo=github)](https://github.com/wangzhichao-jpg/OpenHydroNet)
 [![Gitee Mirror](https://img.shields.io/badge/Gitee-OpenHydroNet-C71D23?logo=gitee)](https://gitee.com/bigtaurus/OpenHydroNet)
+[![Web Calculator](https://img.shields.io/badge/Web_Calculator-openthermolab.org-0284c7)](https://openthermolab.org/calc/hydronet)
 
 **An offline, interpretable steady-state hydraulic calculation and simulation workbench for district heating networks and HVAC chilled/hot water piping systems.**
 
@@ -15,7 +16,7 @@
 
 OpenHydroNet is an open-source hydronic network engineering software designed for district heating distribution systems and central air-conditioning chilled/hot water loops. It combines a modern cross-platform desktop graphical user interface (Electron + React Flow) with a robust, physics-transparent Python numerical solver.
 
-Repositories: [GitHub](https://github.com/wangzhichao-jpg/OpenHydroNet) · [Gitee Mirror](https://gitee.com/bigtaurus/OpenHydroNet)
+Repositories: [GitHub](https://github.com/wangzhichao-jpg/OpenHydroNet) · [Gitee Mirror](https://gitee.com/bigtaurus/OpenHydroNet) · [Web Calculator](https://openthermolab.org/calc/hydronet)
 
 ---
 
