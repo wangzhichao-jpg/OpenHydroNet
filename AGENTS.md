@@ -3,7 +3,8 @@
 OpenHydroNet：离线中文供热/空调水系统稳态水力工作台。Python 内核 + React Flow 界面 + Electron 桌面。
 术语一律以 [GLOSSARY.md](GLOSSARY.md) 为准；命名变量、函数、文件时使用其中的词。
 
-## 分工（ADR-009）
+## 适用范围与分工（ADR-009）
+- **外部贡献者与协作维护者**：本文件中的技术规则、目录说明、常用测试命令、TDD 流程与复盘经验同样适用；但以下 SER8/PC 分工、统一作者（`wangzhichao-jpg`）、双远端同步、`tools/push-remotes.sh`、`systemd` 长任务及发版流程**仅适用于负责人机器**。外部贡献者请使用自己的 Git 姓名与邮箱，通过 Fork + Pull Request 参与，详见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 - 本机 SER8 只做**代码开发**：内核、界面、测试、规范与任务卡。
 - 视频、配音、宣传、网盘交付、Windows 打包分发在用户 PC 端完成。不要在 SER8 上新增媒体/交付工作。
 
@@ -37,6 +38,7 @@ xvfb-run -a -s '-screen 0 1920x1080x24' npm run test:ui          # 另有 graph/
 - 新结论要有测试入口；未实现的不写“完成”。覆盖矩阵状态只能如实升级。
 - 不提交 `.local/`、`artifacts/`、参考说明书原文、CNKI 全文、凭据。
 - 下载优先国内镜像（pip 清华、npm npmmirror），保持 TLS 校验；长任务用 systemd 用户任务 + `.local/*.lock`。
+- **仅负责人机器适用**：以下双远端同步、发版、`tools/push-remotes.sh` 推送及统一作者（`wangzhichao-jpg`）约定仅适用于负责人（SER8/PC）；外部贡献者请见 [CONTRIBUTING.md](CONTRIBUTING.md)，使用本人 Git 身份并仅推送至个人 Fork。
 - 远程：`origin`=GitHub（HTTPS），`gitee`=Gitee（SSH 别名 `gitee-ohn`）。两端保持同一提交。
 - 发版：先在 main 手动触发 CI 预检 `windows-candidate` → 通过后对同一提交打附注标签并 `tools/push-remotes.sh <标签>` → 用标签 CI 产物经 `tools/draft_release.py` 建草稿（不发布，发布由 PC 在 Windows 回归通过且用户明确批准后完成）。
 - 推送一律用 `tools/push-remotes.sh`（仅快进、自动重试、推送后用 ls-remote 核对两端 HEAD）。
